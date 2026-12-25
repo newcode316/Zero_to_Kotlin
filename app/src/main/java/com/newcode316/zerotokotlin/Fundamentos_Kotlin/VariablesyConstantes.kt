@@ -15,8 +15,10 @@ package com.newcode316.zerotokotlin.Fundamentos_Kotlin
  */
 
 fun main (){
-    var age = 33 // Declaración de una Variable con un valor igual a 33 años.
-    val name = "Jesus" // Declaración de un Constante
-    age = 35 // reasignación de valor igual a 35 años.
-    println( "nombre: "+ name +","+ " Edad: " + age)
+    var age = 33 // Declaración de Variable de lectura y escritura
+    age = 35 // Se puede reasignar.
+    val name = "Jesus" // Declaración de un Constante que es de solo lectura.
+    // name = "CodeJ3:16 // no pude ser reasignada marca error.
+
+    println( "nombre: "+ name +","+ " Edad: " + age) // imprime los datos y al final añade un salto de línea.
 }
