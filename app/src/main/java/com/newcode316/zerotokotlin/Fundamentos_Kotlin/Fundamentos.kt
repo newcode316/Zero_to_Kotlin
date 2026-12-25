@@ -2,7 +2,7 @@ package com.newcode316.zerotokotlin.Fundamentos_Kotlin
 
 /**
  * Proyecto: Zero to Kotlin
- * Crerado por: topca
+ * Creado por: topca
  */
 
 /**
