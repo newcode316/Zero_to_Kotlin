@@ -1,5 +1,6 @@
 package com.newcode316.zerotokotlin.Fundamentos_Kotlin
 
+import java.math.BigDecimal
 import java.util.Locale
 
 /**
@@ -91,11 +92,21 @@ fun main(){
 
 
     println("_____ Variables con Double _____") // El Rango de "Double" va desde 4.9E-324 hasta 1.7976931348623157E308
-    val pi: Double = 3.141_592_653_589_793 // Declaración de variable "estatura"
+    val pi: Double = 3.141_592_653_589_793 // Declaración de variable "pi"
     println("Número PI: $pi") // Imprimimos por pantalla
     val minDouble = Double.MIN_VALUE // consulta de valor Mínimo de Double
     val maxDouble = Double.MAX_VALUE // consulta de valor Maximo de Double
     println("El rango de Double va desde $minDouble hasta $maxDouble \n")
+
+
+    println("_____ Variables con BigDecimal _____") // No tiene rango fijo: crece según las cifras del número.
+    val piExacto: BigDecimal = BigDecimal("3.141592653589793238462643383279") // Declaración de variable "piExacto"
+    println("Número PI: $piExacto") // Imprimimos por pantalla
+    val cifrasTotales = piExacto.precision() // Consulta cuántas cifras tiene en total
+    val cifrasDecimales = piExacto.scale() // Consulta cuántas cifras tiene después del punto
+    println("Tiene $cifrasTotales cifras en total y $cifrasDecimales decimales \n")
+
+
 
     println("************ Tabla de Tipos de Datos ************\n")
 
