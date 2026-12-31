@@ -42,7 +42,7 @@ fun main (){
     val multiLineasMultiples: String = """
         Hola, estoy "escribiendo"
             con sangrías!
-    """
+    """ // Multiline String permite cadenas de textos con formatos y estilos más completos.
     println(multiLineasMultiples)
 
 
