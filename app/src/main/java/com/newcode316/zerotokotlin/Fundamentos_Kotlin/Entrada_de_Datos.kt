@@ -38,5 +38,12 @@ fun main (){
     val cotaPunto: Double = alturaInstrumental - vistaMenos // Fórmula: Cota del punto = altura instrumental - vista menos
     println("Cota Punto: %.3f m".format(Locale.US, cotaPunto)) // Imprime el resultado. %.3f lo muestra con 3 decimales y Locale.US usa punto decimal.
 
+    println("Multiline String ") // Raw String
+    val multiLineasMultiples: String = """
+        Hola, estoy "escribiendo"
+            con sangrías!
+    """
+    println(multiLineasMultiples)
+
 
 }
